@@ -1,0 +1,88 @@
+.container {
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.container h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+}
+
+/* Сетка для экранов видеонаблюдения */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 24px;
+}
+
+/* Карточка отдельной камеры */
+.camCard {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    overflow: hidden; 
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.camCard:hover {
+    transform: translateY(-4px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* Место под видеоплеер */
+.videoPlaceholder {
+    background-color: #000; 
+    width: 100%;
+    aspect-ratio: 16 / 9; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #334155;
+}
+
+.videoPlaceholder video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Название камеры под видео */
+.camTitle {
+    padding: 16px;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #e2e8f0;
+    display: flex;
+    align-items: center;
+}
+
+/* Пульсирующая красная точка записи (LIVE) */
+.camTitle::before {
+    content: '';
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #ef4444; 
+    border-radius: 50%;
+    margin-right: 12px;
+    box-shadow: 0 0 8px #ef4444;
+    animation: pulse 1.5s infinite;
+}
+
+/* Анимация пульсации для красной точки */
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+/* Адаптивность для мобильных экранов */
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr; 
+    }
+}

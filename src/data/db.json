@@ -1,0 +1,121 @@
+{
+    "districts": [
+        {
+            "id": "almaly",
+            "name": "Алмалинский"
+        },
+        {
+            "id": "bostandyk",
+            "name": "Бостандыкский"
+        },
+        {
+            "id": "auezov",
+            "name": "Ауэзовский"
+        },
+        {
+            "id": "medeu",
+            "name": "Медеуский"
+        },
+        {
+            "id": "alatau",
+            "name": "Алатауский"
+        },
+        {
+            "id": "turksib",
+            "name": "Турксибский"
+        }
+    ],
+    "crimeStats": [
+        {
+            "districtId": "almaly",
+            "totalCrimes": 342,
+            "types": {
+                "theft": 150,
+                "robbery": 42,
+                "fraud": 80,
+                "hooliganism": 70
+            },
+            "trend": [
+                45,
+                50,
+                65,
+                55,
+                60,
+                67
+            ]
+        },
+        {
+            "districtId": "bostandyk",
+            "totalCrimes": 185,
+            "types": {
+                "theft": 90,
+                "robbery": 15,
+                "fraud": 50,
+                "hooliganism": 30
+            },
+            "trend": [
+                30,
+                25,
+                28,
+                35,
+                32,
+                35
+            ]
+        },
+        {
+            "districtId": "medeu",
+            "totalCrimes": 120,
+            "types": {
+                "theft": 50,
+                "robbery": 10,
+                "fraud": 40,
+                "hooliganism": 20
+            },
+            "trend": [
+                25,
+                20,
+                15,
+                22,
+                18,
+                20
+            ]
+        }
+    ],
+    "complaints": [
+        {
+            "id": 1,
+            "district": "almaly",
+            "text": "Систематический шум после 23:00 во дворе дома по ул. Толе би.",
+            "date": "2026-03-20"
+        },
+        {
+            "id": 2,
+            "district": "medeu",
+            "text": "Не работает уличное освещение возле парка, темно и небезопасно.",
+            "date": "2026-04-01"
+        },
+        {
+            "id": 3,
+            "district": "auezov",
+            "text": "Подозрительные лица часто собираются за гаражами.",
+            "date": "2026-04-02"
+        }
+    ],
+    "cameras": [
+        {
+            "id": 1,
+            "title": "Камера №1 — Алмалинский район (Перекресток)",
+            "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": 2,
+            "title": "Камера №2 — Бостандыкский район (Парк)",
+            "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        },
+        {
+            "id": 3,
+            "title": "Камера №3 — Медеуский район (Сквер)",
+            "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4"
+        }
+    ]
+}

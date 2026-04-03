@@ -1,0 +1,87 @@
+.appContainer {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    background-color: #111827;
+    border-right: 1px solid #1f2937;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    padding: 24px;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #fff;
+    border-bottom: 1px solid #1f2937;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #3b82f6;
+}
+
+.nav {
+    padding: 20px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.navItem {
+    padding: 15px 24px;
+    color: #9ca3af;
+    font-weight: 600;
+    transition: all 0.2s;
+    border-left: 4px solid transparent; /* Подготовка для активного стейта */
+}
+
+.navItem:hover {
+    background-color: #1f2937;
+    color: #fff;
+}
+
+/* Активная вкладка */
+.active {
+    background-color: #1f2937;
+    color: #fff;
+    border-left: 4px solid #3b82f6;
+}
+
+.mainWrapper {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    height: 70px;
+    background-color: #111827;
+    border-bottom: 1px solid #1f2937;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+}
+
+.header h2 {
+    font-size: 1.1rem;
+    color: #d1d5db;
+    margin: 0;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.userInfo {
+    font-size: 0.9rem;
+    color: #10b981;
+    font-family: monospace;
+}
+
+.content {
+    padding: 32px;
+    flex: 1;
+    overflow-y: auto;
+}

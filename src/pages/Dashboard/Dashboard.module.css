@@ -1,0 +1,53 @@
+.title {
+    font-size: 1.5rem;
+    margin-bottom: 24px;
+    color: #fff;
+    margin-top: 0;
+}
+
+.loader {
+    color: #3b82f6;
+    font-family: monospace;
+    font-size: 1.2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 24px;
+    transition: all 0.2s ease;
+    display: block;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #3b82f6;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+.cardHeader {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #64748b;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.cardTitle {
+    font-size: 1.25rem;
+    color: #f8fafc;
+    margin: 0 0 16px 0;
+}
+
+.cardAction {
+    font-size: 0.9rem;
+    color: #3b82f6;
+    font-weight: 600;
+}
